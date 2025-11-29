@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Negocios sin Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Buscador de Negocios sin Página Web</h1>
+        
+        <form id="searchForm" class="search-form">
+            <div class="input-group">
+                <label for="businessType">Tipo de empresa:</label>
+                <input type="text" id="businessType" placeholder="Ej: Restaurante, Barbería, Taller" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="location">Ciudad o país:</label>
+                <input type="text" id="location" placeholder="Ej: Miami, Santo Domingo, Madrid" required>
+            </div>
+            
+            <button type="submit" id="searchBtn">Buscar negocios</button>
+        </form>
+
+        <div id="loading" class="loading hidden">Buscando negocios...</div>
+        
+        <div id="results" class="results"></div>
+    </div>
+
+    <script src="script-proxy.js"></script>
+</body>
+</html>

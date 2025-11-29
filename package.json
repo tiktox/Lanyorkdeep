@@ -1,0 +1,16 @@
+{
+  "name": "business-finder",
+  "version": "1.0.0",
+  "description": "Buscador de negocios sin página web",
+  "main": "proxy-server.js",
+  "scripts": {
+    "start": "node proxy-server.js",
+    "install-deps": "npm install express cors node-fetch dotenv"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "node-fetch": "^2.6.7",
+    "dotenv": "^16.0.3"
+  }
+}
